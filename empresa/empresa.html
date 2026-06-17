@@ -1,0 +1,622 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>el fogon Jarocho – cocina casera veracruzana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display:ital@1&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: #fdf6ec;
+      color: #2a1a0a;
+    }
+
+    /* ── HERO ── */
+
+    .hero {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	background-color: #D6D6D6;
+	background-image:url(madera.jpeg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	width: 1513px;
+	height: 779px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.58);
+    }
+
+    .hero * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero .subtitulo {
+      font-size: .82rem;
+      letter-spacing: .35em;
+      text-transform: uppercase;
+      color: #f5ead8;
+      opacity: .85;
+      margin-bottom: .6rem;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(3rem, 9vw, 6rem);
+      color: #fff;
+      line-height: 1.05;
+      text-shadow: 0 4px 40px rgba(0,0,0,.6);
+    }
+
+    .hero .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: .8rem 2.2rem;
+      border: 2px solid #f5ead8;
+      color: #f5ead8;
+      font-size: .85rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    /* ── ESENCIA ── */
+
+    .esencia {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #fdf6ec;
+    }
+
+    .esencia .fotos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 60px 24px 60px 60px;
+      align-items: end;
+    }
+
+    .esencia .fotos img:first-child {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .esencia .fotos img:last-child {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .esencia .texto {
+      padding: 80px 60px 80px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .esencia .texto .label {
+      font-size: .76rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: #e07b2a;
+      margin-bottom: 1rem;
+    }
+
+    .esencia .texto h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .esencia .texto p {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: #5c3d1e;
+      max-width: 460px;
+    }
+
+    .esencia .texto a {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: .75rem 1.8rem;
+      background: #2a1a0a;
+      color: #f5ead8;
+      font-size: .82rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      align-self: flex-start;
+    }
+
+    /* ── SABORES ── */
+
+    .sabores {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 60px;
+      align-items: start;
+      background: #2a1a0a;
+      color: #f5ead8;
+      padding: 80px 60px;
+    }
+
+    .sabores h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .sabores p {
+      font-size: .95rem;
+      line-height: 1.8;
+      opacity: .8;
+      margin-bottom: 1.6rem;
+    }
+
+    .sabores .cats {
+      display: flex;
+      gap: 1.6rem;
+      flex-wrap: wrap;
+    }
+
+    .sabores .cats span {
+      font-size: .78rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      opacity: .75;
+    }
+
+    .sabores .fotos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .sabores .fotos img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      filter: brightness(.82);
+    }
+
+    /* ── MENÚ ── */
+
+    .menu {
+      background: #111;
+      color: #f5ead8;
+      padding: 90px 60px;
+    }
+
+    .menu > h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.6rem;
+      text-align: center;
+      letter-spacing: .18em;
+      margin-bottom: 70px;
+    }
+
+    .categoria {
+      margin-bottom: 70px;
+    }
+
+    .cat-titulo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .cat-titulo::before,
+    .cat-titulo::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(245, 234, 216, .2);
+    }
+
+    .cat-titulo span {
+      font-size: .76rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: #e07b2a;
+      white-space: nowrap;
+    }
+
+    .cat-fotos {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .cat-fotos.tres   { grid-template-columns: repeat(3, 140px); }
+    .cat-fotos.cuatro { grid-template-columns: repeat(4, 140px); }
+
+    .cat-fotos img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      filter: brightness(.82);
+    }
+
+    .platillo {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(245, 234, 216, .08);
+    }
+
+    .platillo:last-child { border-bottom: none; }
+
+    .platillo .nombre {
+      font-size: .88rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .platillo .tipo {
+      font-size: .76rem;
+      font-style: italic;
+      color: rgba(245, 234, 216, .5);
+      margin-left: 4px;
+    }
+
+    .platillo .puntos {
+      flex: 1;
+      border-bottom: 1px dotted rgba(245, 234, 216, .18);
+      margin: 0 6px;
+      align-self: center;
+    }
+
+    .platillo .precio {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    /* ── LOGO ── */
+
+    .logo-break {
+      background: #111;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px;
+      border-top: 1px solid rgba(245, 234, 216, .1);
+    }
+
+    .logo-break img {
+      width: 160px;
+      height: 160px;
+      object-fit: contain;
+    }
+
+    .logo-break p {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: .9rem;
+      color: #e07b2a;
+      margin-top: .5rem;
+    }
+
+    /* ── CONTACTO ── */
+
+    .contacto {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 400px;
+    }
+
+    .contacto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(.72);
+    }
+
+    .contacto .info {
+      background: #fdf6ec;
+      padding: 80px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contacto .info h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .contacto .info .campo {
+      margin-bottom: 1.4rem;
+    }
+
+    .contacto .info .label {
+      font-size: .7rem;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: #e07b2a;
+      margin-bottom: .35rem;
+    }
+
+    .contacto .info p {
+      font-size: 1rem;
+      color: #5c3d1e;
+    }
+
+  .Regresar p a strong {
+	font-family: Arial, Helvetica, sans-serif;
+}
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="subtitulo">Cocina Casera Veracruzana</p>
+    <p class="subtitulo">&nbsp;</p>
+    <h1>EL FOGÓN<br>JAROCHO</h1>
+    <a href="#menu" class="btn">Come con nosotros</a>
+  </section>
+
+  <!-- ESENCIA VERACRUZANA -->
+  <section class="esencia">
+    <div class="fotos">
+      <img src="ingredientes.jpeg" width="280" height="320" />
+      <img src="metate.jpeg" width="280" height="320" />
+    </div>
+    <div class="texto">
+      <p class="label"><strong>Nuestra historia</strong></p>
+      <h2>Esencia Veracruzana</h2>
+      <p align="justify">El Fogón Jarocho nació del amor por la cocina casera y las tradiciones veracruzanas que pasan de generación en generación. Nuestra fundadora y cocinera, Maricruz Vazquez, ha mantenido vivas estas recetas con cariño y dedicación. En cada preparación se conserva la esencia del hogar, donde los sabores se crean con sazón auténtica y el gusto de la cocina tradicional.</p>
+      <a href="#contacto">Conoce más</a>
+    </div>
+  </section>
+
+  <!-- SABORES DE VERACRUZ -->
+  <section class="sabores">
+    <div>
+      <h2>Sabores de Veracruz</h2>
+      <p>Veracruz es una región con gran tradición gastronómica, llena de sabor y variedad en sus platillos. Aquí se disfrutan antojitos caseros con un estilo único.</p>
+      <div class="cats">
+        <span>Antojitos Tradicionales</span>
+        <span>Tamales</span>
+        <span>Postres Dulces</span>
+      </div>
+    </div>
+    <div class="fotos">
+      <img src="cochinitapibil.jpeg"  width="280" height="200" /> 
+      <img src="empanadasdemanjar.jpeg"  width="280" height="200" />
+      <img src="buñuelos.jpg"  width="280" height="200" />
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section class="menu" id="menu">
+    <h2>Menú</h2>
+
+    <div class="categoria">
+      <div class="cat-titulo"><span>Antojitos Tradicionales</span></div>
+      <div class="cat-fotos tres">
+        <img src="chilerelleno.jpeg" width="140" height="140" />
+        <img src="cochinitapibil.jpeg" width="140" height="140" />
+        <img src="enmoladas.jpeg" width="140" height="140" />
+      </div>
+      <div class="platillo"><span class="nombre">Chiles Rellenos</span><span class="tipo">Pollo o Carne</span><span class="puntos"></span><span 
+      class="precio">$60</span></div>
+      <div class="platillo"><span class="nombre">Tacos de Cochinita Pibil</span><span class="puntos"></span><span class="precio">$50</span></div>
+      <div class="platillo"><span class="nombre">Enmoladas</span><span class="puntos"></span><span class="precio">$60</span></div>
+    </div>
+
+    <div class="categoria">
+      <div class="cat-titulo"><span>Tamales</span></div>
+      <div class="cat-fotos cuatro">
+        <img src="tamaldeelote.jpeg" width="140" height="140" />
+        <img src="masa.jpeg" width="140" height="140" />
+        <img src="bollito.jpeg" width="140" height="140" />
+        <img src="chancletas.jpeg" width="140" height="140" />
+
+      </div>
+      
+      <div class="platillo"><span class="nombre">Tamales de Elote</span><span class="puntos"></span><span class="precio">$55</span></div>
+      <div class="platillo"><span class="nombre">Tamales de Masa CoCida</span><span class="tipo">Pollo o Carne</span><span class="puntos"></span>
+      <span class="precio">$35</span></div>
+      <div class="platillo"><span class="nombre">Bollitos</span><span class="puntos"></span><span class="precio">$15</span></div>
+      <div class="platillo"><span class="nombre">Chancletas</span><span class="puntos"></span><span class="precio">$15</span></div>
+    </div>
+
+    <div class="categoria">
+      <div class="cat-titulo"><span>Postres Dulces</span></div>
+      <div class="cat-fotos tres">
+        <img src="buñuelos2.jpg" width="140" height="140" />
+        <img src="budin.jpg" width="140" height="140" />
+        <img src="empanadasdemanjar.jpeg" width="140" height="140" />
+      </div>
+      <div class="platillo"><span class="nombre">BuÑuelos</span><span class="puntos"></span><span class="precio">$30</span></div>
+      <div class="platillo"><span class="nombre">Budín</span><span class="puntos"></span><span class="precio">$17</span></div>
+      <div class="platillo"><span class="nombre">Empanadas de Manjar</span><span class="puntos"></span><span class="precio">$15</span></div>
+    </div>
+
+  </section>
+
+  <!-- LOGO -->
+  <div class="logo-break">
+    <img src="logof.png" width="160" height="160" alt="Logo El Fogón Jarocho">
+    <p><i>Cocina Casera Veracruzana</i></p>
+  </div>
+
+  <!-- CONTACTO -->
+<section class="contacto" id="contacto">
+<img src="tamal.jpeg"  style="width:300; height:615px; object-fit: cover;&gt;
+&lt;section class="contacto" id="contacto">
+  <div class="info">
+      <h2>Nos Vemos Pronto</h2>
+      <div class="campo">
+        <p class="label"><u>Número Telefónico</u></p>
+        <p>+52 287 245 9530</p>
+      </div>
+      <div class="campo">
+        <p class="label"><u>Enviar Correo Electrónico</u></p>
+<a href="mailto:elfogonjarocho2@gmail.com">elfogonjarocho2@gmail.com</a>
+      </div>
+    <div class="campo">
+        <p class="label"><u>Dirección</u></p>
+        <p>Calle 5 de Febrero, San Antonio Texas Ver.</p>
+    </div>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+  </div>
+</section>
+
+
+
+
+
+<h2 align="center" class="sabores"><strong>FUENTES CONSULTAS</strong></h2>
+</h2>
+<p align="left">&nbsp;</p>
+
+  <div class="menu">
+    <p>Imagen 1 - tomada de: <a href="https://pin.it/716Vi7M8A"
+  target="_blank" rel="noopener noreferrer">https://pin.it/716Vi7M8A</a></p>
+    <p>&nbsp;</p>
+  </div>
+  
+  <div class="menu">
+  Imagen 2 - tomada de: <a href="https://pin.it/1QQRrApFm"
+  target="_blank" rel="noopener noreferrer">https://pin.it/1QQRrApFm</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 3 - tomada de: <a href="https://lifeandthyme.com/food/reflections/chocolate-unwrapped/?utm_source=Pinterest&utm_medium=organic"
+  target="_blank" rel="noopener noreferrer">https://lifeandthyme.com/food/reflections/chocolate-unwrapped/?utm_source=Pinterest&utm_medium=organic</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 4 - tomada de: <a href="https://www.recipeve.net/celebrate-mexican-independence-day-with-authentic-cochinita-pibil/?utm_source=Pinterest&utm_medium=organic"
+  target="_blank" rel="noopener noreferrer">https://www.recipeve.net/celebrate-mexican-independence-day-with-authentic-cochinita-pibil/?utm_source=Pinterest&utm_medium=organic</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 5 - tomada de: <a href="https://www.bautrip.com/guia-viaje/panama/comida/tamales-panamenos"
+  target="_blank" rel="noopener noreferrer">https://www.bautrip.com/guia-viaje/panama/comida/tamales-panamenos</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 6 - tomada de: <a href="https://pbs.twimg.com/media/G9SNsMVW0AIgvpy.jpg"
+  target="_blank" rel="noopener noreferrer">https://pbs.twimg.com/media/G9SNsMVW0AIgvpy.jpg</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 7 - tomada de: <a href="https://hildaskitchenblog.com/recipe/easy-chile-relleno-recipe/?utm_source=Pinterest&utm_medium=organic"
+  target="_blank" rel="noopener noreferrer">https://hildaskitchenblog.com/recipe/easy-chile-relleno-recipe/?utm_source=Pinterest&utm_medium=organic</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 8 - tomada de: <a href="https://www.espressomykitchen.com/enmoladas/?utm_source=Pinterest&utm_medium=organic"
+  target="_blank" rel="noopener noreferrer">https://www.espressomykitchen.com/enmoladas/?utm_source=Pinterest&utm_medium=organic</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 9 - tomada de: <a href="http://www.flavorsofbelize.com/?utm_source=Pinterest&utm_medium=organic#!tamales/c17qu"
+  target="_blank" rel="noopener noreferrer">http://www.flavorsofbelize.com/?utm_source=Pinterest&utm_medium=organic#!tamales/c17qu</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 10 - tomada de: <a href="https://www.kiwilimon.com/receta/postres/recetas-de-postres-frios/tamal-dulce-de-elote"
+  target="_blank" rel="noopener noreferrer">https://www.kiwilimon.com/receta/postres/recetas-de-postres-frios/tamal-dulce-de-elote</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 11 - tomada de: <a href="https://patijinich.com/black-bean-tamales-with-pibil-pork/?utm_source=Pinterest&utm_medium=organic"
+  target="_blank" rel="noopener noreferrer">https://patijinich.com/black-bean-tamales-with-pibil-pork/?utm_source=Pinterest&utm_medium=organic</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 12 - tomada de: <a href="https://pbs.twimg.com/media/G9SNsMVWMAASGRp.jpg"
+  target="_blank" rel="noopener noreferrer">https://pbs.twimg.com/media/G9SNsMVWMAASGRp.jpg</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 13 - tomada de: <a href="https://i.pinimg.com/originals/4f/24/67/4f2467d5dbe2007bc64f91d0fae96e7e.jpg"
+  target="_blank" rel="noopener noreferrer">https://i.pinimg.com/originals/4f/24/67/4f2467d5dbe2007bc64f91d0fae96e7e.jpg</a>
+  </div>
+  
+  <div class="menu">
+  Imagen 14 - tomada de: <a href="https://m.youtube.com/watch?v=1Ds18NBEkdc&feature=share"
+  target="_blank" rel="noopener noreferrer">https://m.youtube.com/watch?v=1Ds18NBEkdc&feature=share</a>
+  </div>
+  
+  <div class="source-item">
+    <p class="menu">Imagen 15 - tomada de: <a href="https://www.maricruzavalos.com/tamales-oaxaquenos/?utm_source=Pinterest&utm_medium=organic"
+  target="_blank" rel="noopener noreferrer">https://www.maricruzavalos.com/tamales-oaxaquenos/?utm_source=Pinterest&utm_medium=organic</a>
+    </p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+  </div>
+  
+  
+  <div class="Regresar">
+    <p><a href="../index.html">
+    <strong>← Volver a inicio </strong></a>
+    </p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+</div>
+
+<style>
+.Regresar {
+    margin-left: 20px; /* separa de la orilla */
+    margin-top: 10px;  /* opcional, separa de arriba */
+}
+
+.Regresar a {
+    display: inline-block;
+    padding: 10px 20px; /* botón más grande */
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px; /* letra más grande */
+    transition: all 0.2s ease;
+}
+
+.Regresar a:hover {
+    background-color: #0056b3;
+}
+
+.Regresar a:active {
+    transform: scale(0.95);
+    background-color: #004494;
+}
+</style>
+
+  
+</body>
+</html>
